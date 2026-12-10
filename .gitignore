@@ -1,0 +1,18 @@
+# Android / Gradle generated files
+.gradle/
+**/.gradle/
+**/build/
+**/local.properties
+*.iml
+
+# Python generated files and local virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.deps/
+
+# Local receiver private key and generated TLS credentials
+03_电脑端（可要可不要，仅起到投屏作用）/receiver-identity.pem
+03_电脑端（可要可不要，仅起到投屏作用）/cast.key
+03_电脑端（可要可不要，仅起到投屏作用）/cast.crt

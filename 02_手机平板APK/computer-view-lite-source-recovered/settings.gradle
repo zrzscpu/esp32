@@ -1,0 +1,3 @@
+rootProject.name = 'computer-view-lite-source-recovered'
+
+include 'app'

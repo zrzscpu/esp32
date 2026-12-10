@@ -1,0 +1,3 @@
+rootProject.name = 'cursor-service-source-recovered'
+
+include 'app'
